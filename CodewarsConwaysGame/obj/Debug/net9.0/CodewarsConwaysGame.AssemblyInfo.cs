@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CodewarsConwaysGame")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+de371a577b010f88aa30af29b381172ae6b2dc1a")]
 [assembly: System.Reflection.AssemblyProductAttribute("CodewarsConwaysGame")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CodewarsConwaysGame")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,14 @@
+C:\Users\brown\OneDrive\Documents\ReposCSharp\CodewarsConwaysGame\CodewarsConwaysGame\bin\Debug\net9.0\CodewarsConwaysGame.exe
+C:\Users\brown\OneDrive\Documents\ReposCSharp\CodewarsConwaysGame\CodewarsConwaysGame\bin\Debug\net9.0\CodewarsConwaysGame.deps.json
+C:\Users\brown\OneDrive\Documents\ReposCSharp\CodewarsConwaysGame\CodewarsConwaysGame\bin\Debug\net9.0\CodewarsConwaysGame.runtimeconfig.json
+C:\Users\brown\OneDrive\Documents\ReposCSharp\CodewarsConwaysGame\CodewarsConwaysGame\bin\Debug\net9.0\CodewarsConwaysGame.dll
+C:\Users\brown\OneDrive\Documents\ReposCSharp\CodewarsConwaysGame\CodewarsConwaysGame\bin\Debug\net9.0\CodewarsConwaysGame.pdb
+C:\Users\brown\OneDrive\Documents\ReposCSharp\CodewarsConwaysGame\CodewarsConwaysGame\obj\Debug\net9.0\CodewarsConwaysGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\brown\OneDrive\Documents\ReposCSharp\CodewarsConwaysGame\CodewarsConwaysGame\obj\Debug\net9.0\CodewarsConwaysGame.AssemblyInfoInputs.cache
+C:\Users\brown\OneDrive\Documents\ReposCSharp\CodewarsConwaysGame\CodewarsConwaysGame\obj\Debug\net9.0\CodewarsConwaysGame.AssemblyInfo.cs
+C:\Users\brown\OneDrive\Documents\ReposCSharp\CodewarsConwaysGame\CodewarsConwaysGame\obj\Debug\net9.0\CodewarsConwaysGame.csproj.CoreCompileInputs.cache
+C:\Users\brown\OneDrive\Documents\ReposCSharp\CodewarsConwaysGame\CodewarsConwaysGame\obj\Debug\net9.0\CodewarsConwaysGame.dll
+C:\Users\brown\OneDrive\Documents\ReposCSharp\CodewarsConwaysGame\CodewarsConwaysGame\obj\Debug\net9.0\refint\CodewarsConwaysGame.dll
+C:\Users\brown\OneDrive\Documents\ReposCSharp\CodewarsConwaysGame\CodewarsConwaysGame\obj\Debug\net9.0\CodewarsConwaysGame.pdb
+C:\Users\brown\OneDrive\Documents\ReposCSharp\CodewarsConwaysGame\CodewarsConwaysGame\obj\Debug\net9.0\CodewarsConwaysGame.genruntimeconfig.cache
+C:\Users\brown\OneDrive\Documents\ReposCSharp\CodewarsConwaysGame\CodewarsConwaysGame\obj\Debug\net9.0\ref\CodewarsConwaysGame.dll
